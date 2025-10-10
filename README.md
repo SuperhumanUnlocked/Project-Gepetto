@@ -1,33 +1,41 @@
 # Project Gepetto
 
-**Gepetto** is a epistemic, hybrid, security-first AI framework that integrates local and cloud-based language models into a coordinated, auditable ecosystem.
+**Gepetto** is an epistemic, security-first hybrid AI framework connecting local and cloud language models through the Gepetto Gateway and the CORDIS knowledge core — designed to evolve into a self-auditing, dialectical intelligence architecture.
 
 A central Security Gateway enforces the One Door Policy, mediating all model interactions and data access. Local models (“Worker Bees”) handle computation and synthesis, while cloud models (“Queens”) orchestrate reasoning and dialogue. The Guardian layer ensures graded trust and verifiable logging.
 
 **Knowledge Core – CORDIS (COherent Relational Dialectical Integrated System):**  
 CORDIS transforms static knowledge into a living, evolving network. It enforces temporal decay, dialectical balance, and structural coherence — preventing knowledge rot and promoting renewal through automated validation and revision cycles.
 
-## 🚀 Gepetto / CORDIS Roadmap (Public Summary)
+## 🚀 Gepetto / CORDIS Roadmap (v2025.10)
 
-**Phase 0 – Foundation ✅**  
-Core architecture and security layers operational.  
-Local (Worker) and cloud (Queen) AIs connected through Gateway.
+**Phase 0 – Foundation ✅ (Aug 2025)**  
+Security Gateway operational; Trust Levels 1–5 live.  
+Local LLMs (Worker Bees via Ollama) and Cloud AIs (Queens) integrated.  
+Auditable file and model access through the One-Door Policy.
 
-**Phase 1 – CORDIS Design 🟡 (Current)**  
-Designing process flows, data structures, and integration layers  
-for the knowledge system (CORDIS).
+**Phase 1 – CORDIS Design ✅ (Oct 2025)**  
+Defined the COherent Relational Dialectical Integrated System (CORDIS).  
+Completed data schemas for Knowledge Nodes, RKI (Resonance/Coherence/Integrity) metrics,  
+and the Inner Logic Engine (ILE v2.1) blueprint.  
+System roles, flows and interface contracts finalized.  
+Ready for implementation phase.
 
-**Phase 2 – Minimal Viable CORDIS (Next)**  
-First live version of CORDIS with verified data flow,  
-structured knowledge nodes, and human-AI review loop.
+**Phase 2 – MVC (Minimal Viable CORDIS) 🔜**  
+Implement the Evidence Gate (tiered validation + domain whitelist).  
+Deploy Knowledge Node storage (JSON + TTL metadata).  
+Activate AI Roundtable (manual trigger + consensus scoring).  
+Initial CORDIS Adapters (crawler, summarizer, persister) in testing.
 
-**Phase 3 – Enhancement**  
-Automation of validation and learning processes.  
-Improved self-organization and adaptive knowledge handling.
+**Phase 3 – Enhancement (planned Q1 2026)**  
+Automate validation and learning pipelines.  
+Add independence checks, version control, and quality feedback loops.  
+Introduce semi-autonomous Roundtable and adaptive Knowledge Node management.
 
-**Phase 4 – Sophistication**  
-Full autonomy in knowledge evolution and validation.  
-AI collaboration through multi-round deliberation and logic checks.
+**Phase 4 – Sophistication (planned Q2–Q3 2026)**  
+Graph-based knowledge network migration.  
+Machine-learning driven source scoring and coherence tests.  
+Full Roundtable automation with multi-round AI deliberation and self-auditing logic.
 
 
 **Vision:**  
