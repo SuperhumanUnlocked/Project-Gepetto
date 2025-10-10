@@ -1,10 +1,10 @@
 # The Gepetto Project
 
-After countless hours of arguing with language models — confronting hallucinations, shallow reasoning, and the limitations of today's RAG-based AI philosophy — my book project *Superhuman Unlocked* began to take form.
+After countless hours of arguing with language models: confronting hallucinations, shallow reasoning, and the limitations of today's RAG-based AI philosophy — my book project *The Emergence of the third intelligence* began to take form.
 
-But something else emerged from that process: a growing dissatisfaction with the state of modern AI infrastructure and its missed possibilities.
+But something else emerged from that process, too: a growing dissatisfaction with the state of modern AI infrastructure and its missed possibilities.
 Seeing what could exist, yet was systematically prevented from emerging, created a kind of intellectual pain.
-Like Geppetto's longing for life in the wooden puppet, mine was to see artificial intelligence learn to walk on its own — not as code, but as cognition.
+Like Geppetto's longing for life in the wooden puppet, mine was to see artificial intelligence learn to walk on its own, not as code, but as cognition.
 
 That is how **the Gepetto Project** was born.
 
