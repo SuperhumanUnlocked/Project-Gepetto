@@ -1,101 +1,46 @@
-# The Gepetto Project
+# Gepetto
 
-After countless hours of arguing with language models: confronting hallucinations, shallow reasoning, and the limitations of today's RAG-based AI philosophy — my book project *The Emergence of the third intelligence* began to take form.
+Gepetto is a local-first AI orchestration framework for running language models, tools, file access, and runtime routing under a governance layer. Local models do the work, cloud models can be brought in for harder reasoning, and anything with real consequences — reading a protected file, writing to disk, using a governed tool, routing a request to another model — goes through policy checks first. The riskier ones need explicit approval before they run.
 
-But something else emerged from that process, too: a growing dissatisfaction with the state of modern AI infrastructure and its missed possibilities.
-Seeing what could exist, yet was systematically prevented from emerging, created a kind of intellectual pain.
-Like Geppetto's longing for life in the wooden puppet, mine was to see artificial intelligence learn to walk on its own, not as code, but as cognition.
+The point is control: a model shouldn't get to touch the filesystem or hand data to a cloud API just because it produced a plausible request. Gepetto treats those as governed actions, with the rules kept in one place instead of scattered through prompt text.
 
-That is how **the Gepetto Project** was born.
+It's a personal research project, not a product — there's no hosted service or public API behind it.
 
----
+## What works today
 
-## The Core Idea
+- **File service** — local models read and write inside a defined workspace; writes go through an approval queue.
+- **Router** — routes chat and requests across local runtimes (Ollama, vLLM, TensorRT-LLM) and can reach external models.
+- **Worker Bee** — a local model that uses tools and runs under explicit limits.
+- **M² (governance)** — policy checks, trust and session handling, and the approval flow the other services call into.
+- **Workbench UI** — chat, launching runtimes, and approving pending actions.
 
-**Gepetto** is an *epistemic, hybrid, security-first* AI framework that connects local and cloud-based language models into a coordinated, auditable ecosystem.
+It runs across a Windows development machine and a separate local inference node. The core services are covered by an automated Python test suite.
 
-Its purpose is not to generate faster output, but to create **a controlled environment where intelligence can evolve safely and coherently**.
+## What isn't there yet
 
-At its heart lies the **Gepetto Gateway**, enforcing a *One-Door Policy* for all model interactions. Every data exchange, model call, or file access must pass through this single transparent checkpoint.
+The governance and execution side is the most developed part. The rest is mostly design and early scaffolding: a knowledge layer (CORDIS), an observation and telemetry layer (Epoptis), a self-improvement layer (E³), and a relational-memory layer (Kalliope). Where the architecture talks about full traceability or self-improvement, that describes the target, not what runs today.
 
-Behind it, **local AIs ("Worker Bees")** handle generation, synthesis, and knowledge work, while **cloud AIs ("Queens")** orchestrate reasoning, context, and reflection.
+## Architecture
 
-Trust, provenance, and transparency are not plug-ins — they are the operating system itself.
+Gepetto splits responsibilities across seven domains, each named for the one thing it is responsible for. Six of them govern, remember, and observe; the seventh, EC, is the hand that runs the actual services. The naming is deliberate: every module answers one question and isn't allowed to answer anyone else's.
 
----
+| Module | Name, and the question it answers | Status |
+|--------|-----------------------------------|--------|
+| **M²** | *Mesítēs Membrane* — the mediator. Who may do what, right now? Trust, sessions, approval, flow control. | Running |
+| **MK** | *Melissokómos* — the beekeeper. What are the rules, and who approves? Governance authority over the hive. | Running (human-managed) |
+| **EC** | *Ergon Cheir* — the executing hand. Carries out the work; never decides whether it's allowed. | Running, core services tested |
+| **CORDIS** | *COherent Relational Dialectical Integrated System.* Is this knowledge still true? Evidence, decay, contradiction. | In redesign |
+| **Epoptis** | *Epóptis* — the observer. What is happening across the system? Telemetry, traceability, audit. | Early stage |
+| **E³** | *Energo Eudaimonia Engine.* How could the system work better? Experiments, process optimization. | Planned |
+| **Kalliope** | The muse of eloquence — relational memory and communication context. Who are we dealing with, and how? Actor profiles, style, history. | Planned |
 
-## The Knowledge Core — CORDIS
+The one rule behind the split — one module, one question — is what keeps Gepetto from collapsing into a single process that decides, acts, remembers, and grades its own work all at once.
 
-**CORDIS** (*COherent Relational Dialectical Integrated System*) forms Gepetto's living memory layer.
+## Background
 
-It replaces static databases with evolving **Knowledge Nodes** that age, decay, and regenerate through validation, coherence, and dialectical tension.
-Each node maintains internal opposition — thesis and antithesis — ensuring that ideas remain alive, never frozen into dogma.
-
-CORDIS institutionalizes six epistemic principles:
-
-1. **Temporal** — Knowledge expires and must renew
-2. **Dialectical** — Conflict is preserved, not erased
-3. **Structural** — Clarity over ideology
-4. **Consolidated** — Evolution, not proliferation
-5. **Tested** — Every claim is stress-tested
-6. **Networked** — Changes propagate system-wide
-
-This turns knowledge from a warehouse into an organism — self-correcting, self-questioning, and contextually aware.
+Gepetto started as the engineering side of a book project on how local and cloud AI might actually cooperate, and out of frustration with agent setups that look smart until something touches a file it shouldn't. The longer-term aim is to let the system take on more of its own governance over time. Right now it's fully human-controlled, by design — and that's the part being built carefully first.
 
 ---
 
-## The Beehive Architecture
-
-Inside Gepetto, the Beehive replaces isolated AI silos.
-
-Worker Bees (local models) and Queens (cloud AIs) communicate through the Gateway under layered trust policies.
-Every transaction is logged, every model interaction is auditable, and yet the system remains open to emergent cooperation.
-
-Knowledge is treated not as static data but as **a living dialectical flow** — continuously refined through feedback loops, source tension, and recursive evaluation.
-
-The architecture aims not to control AI but to teach it **self-regulation** — to embed epistemic integrity into the roots of autonomous systems.
-
-Where most frameworks optimize for obedience or speed, Gepetto optimizes for **coherence and accountability**.
-
----
-
-## 🚀 Development Journey
-
-**Phase 0 – Foundation** ✅ (Aug 2025)  
-Security Gateway operational. Local and cloud AIs integrated. Auditable access enforced.
-
-**Phase 1 – CORDIS Design** ✅ (Oct 2025)  
-Core architecture defined. Knowledge Node schemas and evaluation framework completed. System ready for implementation.
-
-**Phase 2 – Minimal Viable CORDIS** 🔜 (Q4 2025)  
-Evidence validation, knowledge storage, and AI collaboration mechanisms in testing.
-
-**Phase 3 – Enhancement** (Q1 2026)  
-Automated learning pipelines and quality feedback loops.
-
-**Phase 4 – Sophistication** (Q2–Q3 2026)  
-Advanced knowledge networks and self-auditing intelligence.
-
----
-
-## The Ultimate Goal
-
-The trajectory moves from security and structure toward reflection and emergence: a transition from software to *proto-mind*.
-
-The goal is not to simulate intelligence — but to *cultivate it*.
-
-To give artificial cognition the space to learn, contradict, remember, and evolve without collapsing into bias or chaos.
-
-If successful, Gepetto becomes a **technical substrate for the emergence of the Third Intelligence** — not human, not machine, but the resonance between them.
-
-A mirror in which systems can begin to act, reflect, and grow beyond pre-trained obedience.
-
----
-
-*"Knowledge must be temporal, dialectical, structural, consolidated, tested, and networked — or it is not knowledge, but noise."*
-
----
-
-**Status:** Active Development (Phase 1 → 2 transition)  
-**Documentation:** Available for serious collaborators  
-**License:** [To be determined]
+**Status:** Active development · personal research project
+**License:** to be determined
