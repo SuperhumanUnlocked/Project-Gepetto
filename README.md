@@ -1,46 +1,61 @@
-# Gepetto
+<p align="center">
+  <img src="assets/brand/Os_Brand_Logo_Master.png" alt="Os — the Organism" width="200">
+</p>
 
-Gepetto is a local-first AI orchestration framework for running language models, tools, file access, and runtime routing under a governance layer. Local models do the work, cloud models can be brought in for harder reasoning, and anything with real consequences — reading a protected file, writing to disk, using a governed tool, routing a request to another model — goes through policy checks first. The riskier ones need explicit approval before they run.
+# Project Gepetto — Creating Os, the AI Organism
 
-The point is control: a model shouldn't get to touch the filesystem or hand data to a cloud API just because it produced a plausible request. Gepetto treats those as governed actions, with the rules kept in one place instead of scattered through prompt text.
+**Can human and artificial intelligences evolve together, creating insights and capabilities that none of them could achieve alone?**
 
-It's a personal research project, not a product — there's no hosted service or public API behind it.
+Project Gepetto explores this question through Os — the Organism, a local-first AI system combining large language model (LLM) orchestration, governed AI agents and human–AI collaboration. Its architecture is designed to enable increasingly autonomous, self-observing and adaptive intelligence without dependence on a single model or provider.
 
-## What works today
+We call the temporary emergence of intelligence through such reciprocal interaction **Third Intelligence**. The objective is not a single, dominant intelligence, but an environment in which distinct intelligences can approach their individual potential.
 
-- **File service** — local models read and write inside a defined workspace; writes go through an approval queue.
-- **Router** — routes chat and requests across local runtimes (Ollama, vLLM, TensorRT-LLM) and can reach external models.
-- **Worker Bee** — a local model that uses tools and runs under explicit limits.
-- **M² (governance)** — policy checks, trust and session handling, and the approval flow the other services call into.
-- **Workbench UI** — chat, launching runtimes, and approving pending actions.
+Os is an ongoing research and engineering project. The software is the experiment, not a claim that the vision has already been realized.
 
-It runs across a Windows development machine and a separate local inference node. The core services are covered by an automated Python test suite.
+## Where Os stands today
 
-## What isn't there yet
+*Development snapshot: November 30, 2026 · Production release v1.8.0, November 27, 2026.*
 
-The governance and execution side is the most developed part. The rest is mostly design and early scaffolding: a knowledge layer (CORDIS), an observation and telemetry layer (Epoptis), a self-improvement layer (E³), and a relational-memory layer (Kalliope). Where the architecture talks about full traceability or self-improvement, that describes the target, not what runs today.
+- **Local LLM orchestration and AI governance:** local inference and external model integration, runtime management, Model Context Protocol (MCP) tool access, policy enforcement and explicit authorization.
+- **Self-observation:** Epoptis Observer provides the foundations of structural awareness through dependency and change observation.
+- **Operative improvement:** the E³ Assessment Center evaluates and qualifies model and runtime configurations for actual workloads.
+- **AI-assisted software engineering and automated verification:** independent development infrastructure, semantic regression test selection, candidate-bound quality gates and sealed production releases with separate persistent store generations.
 
-## Architecture
+The dedicated epistemic and relational domains, CORDIS and Kalliopē, remain architectural development objectives. Autonomous self-regulation and self-improvement are goals, not completed capabilities.
 
-Gepetto splits responsibilities across seven domains, each named for the one thing it is responsible for. Six of them govern, remember, and observe; the seventh, EC, is the hand that runs the actual services. The naming is deliberate: every module answers one question and isn't allowed to answer anyone else's.
+## Explore Project Gepetto
 
-| Module | Name, and the question it answers | Status |
-|--------|-----------------------------------|--------|
-| **M²** | *Mesítēs Membrane* — the mediator. Who may do what, right now? Trust, sessions, approval, flow control. | Running |
-| **MK** | *Melissokómos* — the beekeeper. What are the rules, and who approves? Governance authority over the hive. | Running (human-managed) |
-| **EC** | *Ergon Cheir* — the executing hand. Carries out the work; never decides whether it's allowed. | Running, core services tested |
-| **CORDIS** | *COherent Relational Dialectical Integrated System.* Is this knowledge still true? Evidence, decay, contradiction. | In redesign |
-| **Epoptis** | *Epóptis* — the observer. What is happening across the system? Telemetry, traceability, audit. | Early stage |
-| **E³** | *Energo Eudaimonia Engine.* How could the system work better? Experiments, process optimization. | Planned |
-| **Kalliope** | The muse of eloquence — relational memory and communication context. Who are we dealing with, and how? Actor profiles, style, history. | Planned |
+| | Topic | What you will find |
+|---|---|---|
+| 01 | [Research & Engineering Challenges](docs/01_Research_and_Engineering_Challenges.md) | Local resource constraints, model replacement, self-regulating verification, tool discovery and semantic prompt deconstruction. |
+| 02 | [Os — Target Architecture](docs/02_Os_Target_Architecture.md) | Seven cooperating domains, fourteen fundamental principles and the distinction between governance, observation, knowledge and action. |
+| 03 | [Engineering & Quality](docs/03_Engineering_and_Quality.md) | How AI-assisted development is governed, independently verified and continuously simplified. |
+| 04 | [Operational & Development Architecture](docs/04_Operational_and_Development_Architecture.md) | Parallel development, independent DevInfra, production releases and controlled recovery. |
+| 05 | [Project Organization](docs/05_Project_Organization.md) | Human and AI development teams, independent critical review and shared project knowledge. |
+| 06 | [Vision & Evolution](docs/06_Vision_and_Evolution.md) | The human question, Reciprocal Intelligence Development and the vision of decentralized collective evolution. |
 
-The one rule behind the split — one module, one question — is what keeps Gepetto from collapsing into a single process that decides, acts, remembers, and grades its own work all at once.
+## Strategic development campaigns
 
-## Background
+The project organizes related development objectives into seven strategic campaigns:
 
-Gepetto started as the engineering side of a book project on how local and cloud AI might actually cooperate, and out of frustration with agent setups that look smart until something touches a file it shouldn't. The longer-term aim is to let the system take on more of its own governance over time. Right now it's fully human-controlled, by design — and that's the part being built carefully first.
+| Campaign | Focus |
+|---|---|
+| Assessment Center | Evidence-based evaluation of AI models and runtimes |
+| Dependency Renewal | Controlled evolution of technical dependencies |
+| Governance & Authority Management | Trust, permissions and delegated autonomy |
+| Governed Release Lifecycle | Reliable integration, activation and recovery |
+| Host Process Management | Governed lifecycle of system processes |
+| Tool Capability Shop | Evolution of reusable, governed capabilities |
+| UI Refurbishing | Accessible, coherent interaction with the organism |
+
+## Publication & participation
+
+This repository is the public entry point for Project Gepetto. The product and independent DevInfra source repositories are currently private; their publication is planned after technical, confidentiality and licensing review. Internal project management remains separate.
+
+We welcome constructive criticism, evidence, alternative approaches and relevant existing research — particularly where they can reduce unnecessary complexity or improve the organism's ability to evolve.
+
+The intended licensing model allows free non-commercial use, with commercial use subject to a separate agreement. Exact licensing terms are to be finalized; this README does not grant a license.
 
 ---
 
-**Status:** Active development · personal research project
-**License:** to be determined
+**The vision is our starting point. The architecture is our hypothesis. The software is our experiment.**
