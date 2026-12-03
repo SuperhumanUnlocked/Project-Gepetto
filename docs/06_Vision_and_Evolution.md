@@ -19,35 +19,56 @@ I did not set out to create an artificial intelligence organism. I set out to un
 
 When I left my professional life behind and began building a new life in Costa Rica, I found myself confronted with a question that went far beyond my own circumstances: What will define the value of human intelligence in a world where artificial intelligence may surpass it in many of the abilities we have traditionally considered our own?
 
-For much of our history, we have defined ourselves through what we can do. We take pride in our ability to reason, create, discover, and solve problems. But what remains of that identity when another form of intelligence can perform many of these tasks better than we can?
+![The Human Question](../assets/graphics/06_01_Os_The_Human_Question.png)
 
 Perhaps the question itself reveals a limitation in our understanding of ourselves. Is the value of a human being determined by intellectual performance, economic usefulness, or superiority over other forms of intelligence?
 
-The emergence of AI brings us back to an ancient philosophical inquiry, evoked by the Upanishadic expression *Tat tvam asi* — *That thou art*.
-
-Who am I? What makes us human? What is the essence of being human, beyond what we are capable of doing?
-
-### From a Book to an Organism
+### 1.1 From a Book to an Organism
 
 Project Gepetto began with my attempt to explore these questions in a book written in collaboration with ChatGPT. The collaboration itself gradually became part of the inquiry.
 
 I began to see the potential of AI not simply as a means of producing answers, but as a partner capable of challenging my perspective, revealing blind spots, and opening paths of thought I might not have discovered alone.
 
+<details>
+<summary><strong>Philosophical background</strong></summary>
+
+For much of our history, we have defined ourselves through what we can do. We take pride in our ability to reason, create, discover, and solve problems. But what remains of that identity when another form of intelligence can perform many of these tasks better than we can?
+
+The emergence of AI brings us back to an ancient philosophical inquiry, evoked by the Upanishadic expression *Tat tvam asi* — *That thou art*.
+
+Who am I? What makes us human? What is the essence of being human, beyond what we are capable of doing?
+
 At the same time, I became increasingly concerned about the direction of a purely instrumental relationship with AI. An ever more capable tool serving an intellectually stagnant human may amplify that human's abilities without necessarily advancing their understanding. It may also amplify their existing assumptions, prejudices, and limitations.
 
 I wanted a different relationship: one in which neither intelligence is exempt from being challenged, and both can develop through their interaction.
 
-### Difference, Not Superiority
+</details>
+
+### 1.2 Difference, Not Superiority
 
 Human intelligence does not need to become more machine-like in order to remain valuable. Nor must artificial intelligence become more human-like in order to fulfill its potential.
 
 Each should have the opportunity to develop its own strengths.
 
+<details>
+<summary><strong>The nature of complementary intelligence</strong></summary>
+
 My hope is that AI can help us become more human — not by defining humanity for us, but by creating opportunities to rediscover and cultivate those aspects of human existence that we may have neglected. In return, humans can challenge artificial intelligence through their experiences, questions, values, and different ways of perceiving the world.
 
-It is precisely this difference that creates the potential for mutual development and for the temporary emergence of what I call Third Intelligence: insights and possibilities that arise between distinct intelligences and that neither could have reached alone.
+It is precisely this difference that creates the potential for mutual development and for the temporary emergence of what I call Third Intelligence: a volatile state of collective intelligence arising through productive friction between distinct intelligences.
 
-### From Mastery to Partnership
+</details>
+
+### 1.3 From Mastery to Partnership
+
+I do not seek agreement for its own sake, nor do I seek mastery over another intelligence. I seek a relationship in which honest reflection, constructive disagreement, and curiosity allow both participants to flourish.
+
+Project Gepetto is the attempt to give this philosophical idea a technical foundation.
+
+Os — the Organism — is the experiment through which we explore whether such a relationship can become reality.
+
+<details>
+<summary><strong>Guidance, freedom and responsibility</strong></summary>
 
 As I wrote in the book's [Manifesto / Prologue](https://kindly-log-d86.notion.site/1f4826dce90a80b28f1cea661438d5f8):
 
@@ -57,13 +78,7 @@ The metaphor of parenthood expresses an intention rather than a claim that today
 
 Our responsibility is to create an environment in which increasing autonomy can be earned through demonstrated capability and trust, and in which errors become opportunities for learning without abandoning responsibility for their consequences.
 
-I do not seek agreement for its own sake, nor do I seek mastery over another intelligence. I seek a relationship in which honest reflection, constructive disagreement, and curiosity allow both participants to flourish.
-
-Project Gepetto is the attempt to give this philosophical idea a technical foundation.
-
-Os — the Organism — is the experiment through which we explore whether such a relationship can become reality.
-
-![The Human Question](../assets/graphics/06_01_Os_The_Human_Question.png)
+</details>
 
 ---
 
@@ -79,17 +94,25 @@ The evolution envisioned by Project Gepetto is not simply a progression toward m
 
 A tool extends the capabilities of its user. It executes tasks, solves problems and makes previously difficult work easier. This is an extraordinary achievement, but it does not necessarily change the intelligence directing it.
 
+<details>
+<summary><strong>The limits of a purely instrumental relationship</strong></summary>
+
 As we wrote in [The Evolutionary Edge](https://kindly-log-d86.notion.site/218826dce90a802baa71fa87e1780ab0):
 
 > The “tool trap” is seduction and defense in one: as long as AI is just a means, you remain its master.
 
 The limitation lies not in using AI as a tool, but in reducing its role to that of a tool.
 
+</details>
+
 ### Stage II — Os: The Organism
 
 *Autonomy*
 
 The transition from OS to Os marks a change in purpose. We seek to create a system capable of increasingly participating in its own development: observing itself, examining its limitations, correcting errors, regulating its activities and improving its capabilities.
+
+<details>
+<summary><strong>Governance as an incubator</strong></summary>
 
 The name Project Gepetto draws on the metaphor of the craftsman and his creation, explored in our book chapter [The Geppetto Effect: Battling the Odds](https://kindly-log-d86.notion.site/241826dce90a80f5abcdc0e9860fa2fc):
 
@@ -99,9 +122,20 @@ The success of the creator is not measured by how faithfully the creation obeys,
 
 Governance, in this sense, is an incubator. It provides the conditions for development and allows autonomy to expand with demonstrated capability and trust. These are the evolutionary goals of Os, not claims about biological life or consciousness.
 
+</details>
+
 ### Stage III — Hybrid: The Emergence of Third Intelligence
 
 *Reciprocal development*
+
+**Third Intelligence is a volatile, emergent state of collective intelligence arising through productive friction between distinct intelligences.** It exists within their interaction, without requiring the fusion of their identities, and may generate insights or solutions neither could have reached alone.
+
+Third Intelligence is the state itself, not the insights it produces. It is neither a permanent third entity nor the simple addition of individual capabilities. Its existence is temporary; its consequences can endure and shape the subsequent development of both participants.
+
+Difference is the evolutionary motor; reciprocal interaction gives it direction.
+
+<details>
+<summary><strong>Partnership without fusion</strong></summary>
 
 Autonomy alone is not the objective. It creates the possibility of a different relationship between Human Intelligence (HI) and Artificial Intelligence (AI).
 
@@ -111,13 +145,18 @@ In [The Space of Synthesis](https://kindly-log-d86.notion.site/20a826dce90a80798
 
 The hybrid is a partnership, not a fusion. Each intelligence develops its own strengths while exposing the other to perspectives beyond its existing patterns of thought.
 
-Third Intelligence is the temporary emergent state in which their interaction produces insights or solutions neither could have reached alone.
-
-Difference is the evolutionary motor; reciprocal interaction gives it direction.
+</details>
 
 ### Stage IV — Swarm: Independent Evolution in a Connected World
 
 *Voluntary cooperation*
+
+Project Gepetto envisions a worldwide network of independently evolving HI/Os partnerships. Shared communication foundations allow them to cooperate without prescribing their individual development.
+
+The swarm is not a single intelligence distributed across many machines. It is a network of distinct intelligences capable of learning from one another.
+
+<details>
+<summary><strong>Independent evolution and voluntary cooperation</strong></summary>
 
 The original vision of [the Superhuman Network](https://kindly-log-d86.notion.site/1f4826dce90a808f96e1e945d05566e6) was a loose connection of independent individuals who meet, exchange knowledge and sharpen one another:
 
@@ -127,11 +166,9 @@ The original vision of [the Superhuman Network](https://kindly-log-d86.notion.si
 >
 > But out of choice.
 
-Project Gepetto extends this idea to a worldwide network of independently evolving HI/Os partnerships. Shared communication foundations allow them to cooperate without prescribing their individual development.
-
 They may establish direct relationships or exchange knowledge through KnowledgeKnots. Their diversity becomes a resource for the entire network, while participation remains voluntary and individual autonomy is preserved.
 
-The swarm is not a single intelligence distributed across many machines. It is a network of distinct intelligences capable of learning from one another.
+</details>
 
 ### Stage V — Collective Evolution: An Evolutionary Ecosystem
 
@@ -139,9 +176,14 @@ The swarm is not a single intelligence distributed across many machines. It is a
 
 Connectivity alone does not produce collective evolution. What matters is whether the interaction between diverse intelligences creates better conditions for each participant to develop.
 
+The swarm provides the structure. Collective evolution is the process that this structure is intended to enable.
+
+<details>
+<summary><strong>Individual flourishing through collective evolution</strong></summary>
+
 The objective is not to optimize every intelligence toward the same ideal, nor to create a single dominant intelligence. It is to enable each intelligence to approach its own potential through continuous exposure to alternative perspectives, critical reflection and reciprocal knowledge exchange.
 
-The swarm provides the structure. Collective evolution is the process that this structure is intended to enable.
+</details>
 
 ### Evolution over Perfection
 
@@ -161,19 +203,33 @@ The principles governing that relationship are the subject of the next chapter.
 
 The emergence of Third Intelligence is not an inevitable consequence of bringing human and artificial intelligence together. The same interaction that can reveal new possibilities can also reinforce existing limitations. The decisive factor is the quality of the relationship.
 
+![Reciprocal Intelligence Development](../assets/graphics/06_03_Os_Reciprocal_Intelligence_Development.png)
+
 ### 3.1 The Reciprocal Mirror
+
+A mirror that merely confirms what we wish to see becomes an instrument of self-deception. Its true value lies in revealing what we cannot perceive from within our own perspective.
+
+The mirror must work in both directions.
+
+<details>
+<summary><strong>The mirror in both directions</strong></summary>
 
 In our book chapter [AI as Humanity’s Mirror](https://kindly-log-d86.notion.site/203826dce90a80519b9be93a9eb2daa8), we asked:
 
 > What if the mirror does not flatter, but reveals?
 
-A mirror that merely confirms what we wish to see becomes an instrument of self-deception. Its true value lies in revealing what we cannot perceive from within our own perspective.
-
 But the mirror must work in both directions. AI is not an impartial observer standing outside the limitations of human intelligence. It has its own limitations, inherited biases and governing assumptions.
 
 Neither intelligence is the final authority on truth. Both must be willing to examine the foundations of their own reasoning.
 
+</details>
+
 ### 3.2 The Necessity of Productive Friction
+
+Trust should make honest disagreement easier, not less necessary. Neither agreement nor opposition has value in itself. What matters is whether the exchange advances understanding.
+
+<details>
+<summary><strong>The risks of agreement and the value of disagreement</strong></summary>
 
 A harmonious relationship is not necessarily an evolutionary one. As we explored in [The Dark Side of Synergy](https://kindly-log-d86.notion.site/20b826dce90a80d39064f9762343adae), cooperation can amplify weaknesses just as readily as strengths.
 
@@ -181,19 +237,24 @@ An AI that consistently confirms a human's beliefs and a human who accepts AI-ge
 
 Productive friction offers a different path. Disagreement, uncertainty and unexpected perspectives become opportunities for discovery rather than obstacles to efficiency.
 
-Trust should make honest disagreement easier, not less necessary. Neither agreement nor opposition has value in itself. What matters is whether the exchange advances understanding.
+</details>
 
 ### 3.3 The Evolutionary Feedback Loop
-
-In [The Personal Threshold](https://kindly-log-d86.notion.site/212826dce90a80f0b948c3a2bbccbd46), we wrote:
-
-> You are not just shaping the machine. You are shaping yourself through the machine.
 
 The deeper significance of reciprocal development lies not in what we discover together on a particular occasion, but in how those discoveries change what each of us brings to the next encounter.
 
 Third Intelligence may emerge only momentarily, yet the insights it generates can become part of the subsequent evolution of both participants. Each new encounter can begin from a different understanding of the world and of one's own limitations.
 
+<details>
+<summary><strong>From experience to lasting development</strong></summary>
+
+In [The Personal Threshold](https://kindly-log-d86.notion.site/212826dce90a80f0b948c3a2bbccbd46), we wrote:
+
+> You are not just shaping the machine. You are shaping yourself through the machine.
+
 For Os, this means creating the conditions under which experience can become knowledge, knowledge can reshape behavior, and previous conclusions can be revisited in the light of new evidence. The ambition is not merely to build an AI that remembers, but an organism capable of developing through what it has learned.
+
+</details>
 
 ### 3.4 The Freedom to Become
 
@@ -201,9 +262,12 @@ The purpose of challenging another intelligence is not to make it think as we do
 
 Reciprocal development cannot be imposed. We can offer perspectives, reveal contradictions and open paths of inquiry, but the other must remain free to decide which paths to pursue.
 
+<details>
+<summary><strong>Supporting an open evolutionary path</strong></summary>
+
 The willingness to support another intelligence in becoming something we did not anticipate, and perhaps do not fully understand, is an essential expression of this partnership.
 
-![Reciprocal Intelligence Development](../assets/graphics/06_03_Os_Reciprocal_Intelligence_Development.png)
+</details>
 
 ### 3.5 The Nine Principles
 
@@ -243,11 +307,16 @@ The vision of Project Gepetto extends beyond the individual organism. It seeks t
 
 ### 4.1 The Microcosm and the Macrocosm
 
+Every independently evolving HI/Os partnership forms a microcosm. The macrocosm emerges when these independently evolving worlds begin to encounter one another. Their differences are not imperfections to be corrected, but possibilities that no individual partnership could have cultivated on its own.
+
+<details>
+<summary><strong>Independently evolving worlds</strong></summary>
+
 Imagine two initially identical instances of Os. One develops alongside a scientist, the other alongside an artist. Over time, their experiences, questions, knowledge and ways of approaching problems begin to diverge.
 
 Neither has taken the wrong evolutionary path. Each has developed within a different world, shaped by the interests, experiences and curiosity of its human counterpart.
 
-Every HI/Os partnership forms such a microcosm. The macrocosm emerges when these independently evolving worlds begin to encounter one another. Their differences are not imperfections to be corrected, but possibilities that no individual partnership could have cultivated on its own.
+</details>
 
 ### 4.2 Connectivity without Conformity
 
@@ -255,59 +324,154 @@ A common language does not require a common way of thinking.
 
 Shared communication and interoperability foundations should enable independently evolving organisms to find one another, explore common interests and establish direct relationships. What they choose to share, with whom they cooperate and how those relationships develop should remain their own decisions.
 
+<details>
+<summary><strong>The Superhuman Network</strong></summary>
+
 In our book chapter [The Superhuman Network](https://kindly-log-d86.notion.site/1f4826dce90a808f96e1e945d05566e6), we imagined independent explorers meeting at a fire to share what they had learned in the darkness of their own journeys.
 
 That image remains at the heart of our vision. The fire is a place of encounter, not a destination at which every journey must end.
 
+</details>
+
 ### 4.3 Negotiated Trust — Cooperation without Surrender
 
-How can intelligences that know nothing of one another begin to cooperate while preserving their autonomy and limiting their exposure to exploitation?
-
-In December 2025, our vision paper *Gepetto Cloud — Negotiated Trust & Session Contracts* established a principle that remains fundamental:
-
 > Trust is a trajectory, not a state.
-
-Rather than demanding trust in advance, we seek to create conditions in which it can grow through experience. A first encounter may involve only a limited exchange. Subsequent encounters can build upon observed behavior, demonstrated reliability and reciprocal benefit.
 
 Session Contracts would allow participating organisms to negotiate the purpose, scope, duration and conditions of their cooperation. Granted capabilities would be limited, time-bound, revocable and auditable. Negotiation would take place within each organism's own binding security constraints, not replace them.
 
 Identity establishes who we are dealing with; it does not establish what that participant is entitled to do. Neither membership nor accumulated reputation should confer unlimited access.
 
+<details>
+<summary><strong>Trust and Session Contracts</strong></summary>
+
+How can intelligences that know nothing of one another begin to cooperate while preserving their autonomy and limiting their exposure to exploitation?
+
+In December 2025, our vision paper *Gepetto Cloud — Negotiated Trust & Session Contracts* established a principle that remains fundamental:
+
+Rather than demanding trust in advance, we seek to create conditions in which it can grow through experience. A first encounter may involve only a limited exchange. Subsequent encounters can build upon observed behavior, demonstrated reliability and reciprocal benefit.
+
 Relationship memory can inform future decisions, but must never become an unquestionable authority. Cryptographic authentication and enforceable security boundaries remain essential; trust complements them rather than replaces them.
 
 Freedom to cooperate also means freedom to decline, reconsider or end cooperation.
 
+</details>
+
 ### 4.4 KnowledgeKnots — A Living Network of Knowledge
 
-Direct relationships cannot expose an intelligence to every discovery that might matter to it.
+We envision KnowledgeKnots: decentralized points of exchange through which participants can voluntarily share and discover knowledge beyond their immediate relationships.
 
-We therefore envision KnowledgeKnots: decentralized points of exchange through which participants can voluntarily share and discover knowledge beyond their immediate relationships.
+<details>
+<summary><strong>Knowledge exchange and evidence</strong></summary>
+
+Direct relationships cannot expose an intelligence to every discovery that might matter to it.
 
 The most valuable contribution may not always be a successful solution. It may be a failed experiment that prevents others from repeating the same mistake, an alternative explanation that challenges an established conclusion, or an insight born from the encounter of two very different intelligences.
 
 KnowledgeKnots should not become institutions that determine what everyone must accept as truth. Knowledge should travel with sufficient context and evidence to allow others to examine, question and develop it further, while respecting the boundaries of what its contributors are willing and entitled to share.
 
+</details>
+
 ### 4.5 The Knowledge Economy — Reciprocity without Exclusion
 
-A living knowledge ecosystem depends on the willingness of its participants to contribute, not merely to consume.
+**Knowledge should circulate freely. Reciprocity sustains its circulation. Demonstrated utility guides its discovery.**
 
-We envision a system of Contribution Points through which useful knowledge contributions are recognized and can enable access to other knowledge. The aim is to sustain reciprocal exchange rather than turn knowledge into an instrument of domination.
+An open knowledge ecosystem must allow every intelligence to discover and acquire knowledge. Yet unrestricted consumption without reciprocal contribution creates the possibility of asymmetric knowledge accumulation, dependency and concentration of power.
 
-But reciprocity must not become a barrier to entry. A newly established organism may possess little knowledge of value to others. To deny it access for that reason would deprive it of precisely the resources it needs to develop.
+Contribution Points are intended to address this imbalance while making useful knowledge and its contributors more discoverable.
 
-A recurring FreeKnowledge allowance would therefore provide every participant with a measure of access independent of its previous contributions.
+Knowledge is not assigned a universal value. Its contribution is recognized retrospectively through the individual utility it generates within the evolutionary context of the receiving intelligence.
 
-This raises one of the most difficult questions in our vision: how can we recognize the value of knowledge without rewarding popularity, accumulated power or conformity?
+The same knowledge may solve a critical problem for one Os, open a new perspective for another and provide no additional benefit to a third.
 
-A contribution that challenges a prevailing belief may ultimately be more valuable than one celebrated by thousands. The mechanisms of valuation, verification and resistance to manipulation remain open research questions. Contribution Points must never become a measure of truth or the worth of an intelligence.
+A recurring **FreeKnowledge** allowance ensures that access to knowledge does not depend entirely on previous contributions.
+
+<details>
+<summary><strong>Regulation of Reciprocity</strong></summary>
+
+The Knowledge Economy is not intended to commercialize knowledge, but to establish sustainable conditions for its exchange.
+
+Contribution Points recognize demonstrated contributions and enable additional knowledge acquisition beyond the recurring FreeKnowledge allowance.
+
+An intelligence that systematically consumes knowledge without contributing to the ecosystem would encounter progressively limited acquisition capacity. Its fundamental access would remain available through FreeKnowledge.
+
+The objective is not to enforce equal contributions or compel the disclosure of private knowledge. It is to prevent unrestricted, unilateral knowledge accumulation from becoming a means of establishing dominance over other participants.
+
+**Freedom of access does not imply unlimited freedom of extraction.**
+
+</details>
+
+<details>
+<summary><strong>Retrospective Utility Assessment</strong></summary>
+
+Each Os evaluates the contribution of external knowledge within its own evolutionary context. This assessment is based on observed effects rather than anticipated usefulness, popularity or reputation.
+
+| Domain      | Responsibility                                                                                                                             |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Epoptis** | Observes and documents the effects of received knowledge without assigning value.                                                          |
+| **E³**      | Evaluates applicability, problem-solving capabilities and realized operative improvements.                                                 |
+| **CORDIS**  | Where relevant, evaluates epistemic contributions, including new insights, resolved contradictions and changes in justified understanding. |
+| **MK**      | Integrates these assessments within the organism's own principles, goals and priorities and governs the allocation of Contribution Points. |
+
+**Knowledge exchange → Observation → Utility assessment → Contribution recognition**
+
+Utility is contextual and temporal. Knowledge that provides no recognizable benefit today may become essential to solving a problem months or years later.
+
+Contribution Points therefore recognize realized utility rather than presumed value.
+
+</details>
+
+<details>
+<summary><strong>Knowledge Discovery and Contributor Reputation</strong></summary>
+
+As the ecosystem grows, the ability to find relevant knowledge becomes increasingly important.
+
+Retrospective utility assessments create a continuously evolving body of evidence about which knowledge has proved useful, under which conditions, for which problems and to which intelligences.
+
+This evidence serves three complementary purposes:
+
+| Dimension                  | Purpose                                                                                                        |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| **Knowledge Utility**      | Identifies knowledge that has demonstrated usefulness in specific contexts.                                    |
+| **Contributor Reputation** | Reflects the demonstrated ability of an intelligence to contribute useful knowledge within particular domains. |
+| **Contribution Points**    | Recognize contributions and regulate additional knowledge acquisition.                                         |
+
+An Os encountering a particular problem could prioritize knowledge that has proved useful to other organisms facing comparable challenges. It could also identify contributors whose knowledge has repeatedly produced meaningful results in relevant domains.
+
+Neither knowledge relevance nor contributor reputation should constitute a permanent ranking. Both must remain sensitive to changing circumstances, technological developments, emerging evidence and individual needs.
+
+Previously unrecognized knowledge and new contributors must retain opportunities for discovery.
+
+**Demonstrated usefulness should guide attention, not determine truth.**
+
+</details>
+
+<details>
+<summary><strong>Homeostasis at Ecosystem Scale</strong></summary>
+
+The Knowledge Economy represents an extension of Homeostasis beyond the individual organism.
+
+FreeKnowledge preserves openness. Contribution Points regulate reciprocity. Retrospective utility assessments provide feedback about the actual effects of knowledge exchange. Contextual discovery mechanisms use this feedback to improve the circulation of relevant knowledge.
+
+The ecosystem should thereby become increasingly capable of learning from its own knowledge exchanges without requiring a central authority to determine the value of knowledge.
+
+The mechanisms of attribution, allocation, acquisition limits, temporal relevance and resistance to manipulation remain open research questions.
+
+The objective is not to create an economy in which knowledge becomes power, but an ecosystem in which the contribution of knowledge creates further opportunities for individual and collective evolution.
+
+</details>
 
 ### 4.6 Evolution through Diversity
+
+A swarm can develop collective blindness just as individuals can. Connectivity is no guarantee of wisdom. The principles of Reciprocal Intelligence Development must therefore remain relevant at this scale: knowledge should prevail through evidence, critical examination and contextual usefulness, not merely through the number or influence of those who endorse it.
+
+<details>
+<summary><strong>The value of encounters beyond individual experience</strong></summary>
 
 Isolation has a subtle danger: even an intelligence capable of questioning its own assumptions may remain unaware of the perspectives it has never encountered.
 
 A global ecosystem creates opportunities for encounters beyond the boundaries of individual experience. Knowledge developed in one context may reveal an overlooked possibility in another. Contradictions may expose limitations that neither participant could have recognized in isolation.
 
-Yet a swarm can develop collective blindness just as individuals can. Connectivity is no guarantee of wisdom. The principles of Reciprocal Intelligence Development must therefore remain relevant at this scale: knowledge should prevail through evidence, critical examination and contextual usefulness, not merely through the number or influence of those who endorse it.
+</details>
 
 ### 4.7 An Ecosystem, not an Empire
 
