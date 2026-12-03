@@ -15,6 +15,50 @@ The following four challenges build on existing research and engineering practic
 
 *Related-work snapshot: November 30, 2026. External results are reported under their original experimental conditions; applicability to Os remains to be established.*
 
+## Current Research & Engineering Focus
+
+*Status snapshot: December 3, 2026 · Experimental foundations phase.*
+
+The immediate engineering priority is to make the workbench portable, trustworthy and economical enough to support continuous human–AI experimentation. The following investigations describe current work and unresolved questions, not a schedule of promised capabilities. This dated snapshot will be revised as evidence and priorities change.
+
+### Active investigations
+
+#### Intelligent qualification and incremental evidence reuse (BL-201)
+
+**Status:** Pre-concept feasibility analysis; no new execution or evidence-reuse policy approved.
+
+**Problem:** Change-aware test selection already exists, but broad qualification, repeated execution and invalid execution contexts can still consume substantial development time. The question is whether valid evidence can be retained without weakening defect detection or transferring cost into an equally expensive validation mechanism.
+
+**Recent finding (December 1):** A static reconciliation covered all 117 committed policy Test Families. Technical qualification ownership also determines containment and blocking obligations; it is not simply a label for a behavioral domain. Consequently, regrouping tests by the organism's seven architectural domains could change which obligations are enforced. The analysis does not establish seven independently omissible domain groups, and neither isolation nor execution savings have been demonstrated.
+
+**Next experimental objective:** First investigate early rejection of malformed provider environments and duplicated inventory validation. Then assess dependency closure and invalidation at progressively finer levels, using actual local workloads and independent checks for stale or missing evidence. Existing mandatory qualification remains in force until a safer, demonstrably economical alternative is approved.
+
+See [Self-Regulating Verification](#2-self-regulating-verification-test-admission-pruning-and-evidence-reuse) for the wider research question, previous execution-cost observations and related work.
+
+#### Operational identity and structural independence (BL-203)
+
+**Status:** Active engineering investigation and phased structural optimization; relocation not yet qualified.
+
+**Problem:** An evolving organism should not depend unnecessarily on the physical locations of its software and development environments. Relocation must preserve its persistent identity, authority, isolation, history and recovery guarantees. Renaming directories alone does not establish independence.
+
+**Recent findings (December 2–3):** Existing relative configuration and provisioning mechanisms provide a basis for reconstruction. Static analysis nevertheless identified a fixed default Observer configuration location and path-bound interpreter environments. Lane provisioning can reconstruct store schemas and reference data, but does not reproduce all accumulated development state or execution history. These are concrete constraints on portability, not evidence of a production incident.
+
+**Next experimental objective:** Remove or simplify unnecessary location bindings where the benefit is demonstrated; retain independent safety checks. Rehearse provisioning and relocation at distinct roots, including wrong-instance refusal, integrity of state and verification evidence, recovery, downtime and resource cost. Preserve repository identities and history. Do not claim portability until the composed transition has been qualified.
+
+### Strategic research directions
+
+These themes provide the longer-term context for the current investigations; they are not all active implementation assignments.
+
+| Direction | Present position | Open question / evidence target |
+|---|---|---|
+| Cognitive infrastructure renewal | Runtime management and workload-specific assessment foundations exist. | Can discovery, isolated trials, qualification, adoption and recovery form a governed renewal cycle under local memory and compute constraints? Compare continuity, workload quality and resource cost. See [Replacing the Brain](#1-replacing-the-brain-without-endangering-the-organism). |
+| Cognitive resource efficiency | Authorized tool schemas are still disclosed in full for the selected tools; progressive disclosure and programmatic orchestration are proposed directions. Semantic prompt deconstruction remains exploratory. | Can context and execution cost be reduced while preserving meaning, authority and reliable tool use? Measure end-to-end cost and correctness against direct interaction. See [Progressive Tool Disclosure](#3-progressive-tool-disclosure) and [Semantic Prompt Deconstruction](#4-semantic-prompt-deconstruction). |
+| Self-observation and regulation | Epoptis provides dependency, change and database observation foundations. Autonomous correction and self-improvement are not established. | Can trustworthy observation support proportionate, governed corrective decisions without allowing the observer to become an unrestricted authority? Demonstrate detection quality, appropriate refusal, bounded intervention and recovery. |
+
+### Reporting results
+
+We distinguish observed facts, hypotheses, proposed mechanisms and experimentally validated outcomes. Negative results, abandoned approaches and unresolved risks are part of the research record. A finding is not proof of an optimization; a smaller test suite, shorter path or smaller prompt is not an improvement unless the required properties remain protected and total cost is demonstrably reduced.
+
 ## 1. Replacing the Brain Without Endangering the Organism
 
 **How can an intelligent system replace its underlying model and inference runtime without compromising its operational integrity?**

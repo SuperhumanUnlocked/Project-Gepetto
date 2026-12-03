@@ -20,7 +20,7 @@ The software presented here represents the current state of these foundations �
 
 *Os v1.9.1 — The current experimental foundations.*
 
-[Explore the UI](#inside-os) · [Explore the documentation](#explore-project-gepetto)
+[Explore the UI](#inside-os) · [Current research focus](#current-research--engineering-focus) · [Explore the documentation](#explore-project-gepetto)
 
 We call the temporary emergence of intelligence through such reciprocal interaction **Third Intelligence**. The objective is not a single, dominant intelligence, but an environment in which distinct intelligences can approach their individual potential.
 
@@ -58,6 +58,21 @@ Os is an ongoing research and engineering project. The software is the experimen
 - **AI-assisted software engineering and automated verification:** independent development infrastructure, semantic regression test selection, candidate-bound quality gates and sealed production releases with separate persistent store generations.
 
 The dedicated epistemic and relational domains, CORDIS and Kalliopē, remain architectural development objectives. Autonomous self-regulation and self-improvement are goals, not completed capabilities.
+
+## Current Research & Engineering Focus
+
+*Status snapshot: December 3, 2026 — building the experimental foundations.*
+
+| Current investigation | Problem and next objective | Status |
+|---|---|---|
+| Intelligent Qualification (BL-201) | Reduce repeated verification cost without weakening mandatory evidence or defect detection. | Feasibility analysis |
+| Structural Independence (BL-203) | Remove unnecessary location coupling while preserving identity, authority, state and recovery. | Active engineering investigation |
+
+**Recent findings:** Analysis of 117 policy Test Families revealed that semantic domain ownership and technical qualification responsibility are not interchangeable. Relocation analysis identified remaining absolute location bindings, path-bound environments and limits of state reconstruction. Neither reduced verification cost nor portable relocation has yet been demonstrated.
+
+**Strategic research directions:** Cognitive infrastructure renewal, cognitive resource efficiency, and the transition from self-observation to governed self-regulation.
+
+Read the [current investigations, open questions and next experimental objectives](docs/01_Research_and_Engineering_Challenges.md#current-research--engineering-focus) for the detailed research status, including findings and limitations.
 
 ## Explore Project Gepetto
 
