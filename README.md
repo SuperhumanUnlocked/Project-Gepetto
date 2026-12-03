@@ -8,9 +8,37 @@
 
 Project Gepetto explores this question through Os — the Organism, a local-first AI system combining large language model (LLM) orchestration, governed AI agents and human–AI collaboration. Its architecture is designed to enable increasingly autonomous, self-observing and adaptive intelligence without dependence on a single model or provider.
 
+[![Os — The Organism home interface](assets/graphics/Os_Screenshot_HOME.png)](assets/graphics/Os_Screenshot_HOME.png)
+
+*The Organism — Os v1.9.1 user interface.*
+
+[Explore the UI](#inside-os) · [Explore the documentation](#explore-project-gepetto)
+
 We call the temporary emergence of intelligence through such reciprocal interaction **Third Intelligence**. The objective is not a single, dominant intelligence, but an environment in which distinct intelligences can approach their individual potential.
 
 Os is an ongoing research and engineering project. The software is the experiment, not a claim that the vision has already been realized.
+
+## Inside Os
+
+*Os v1.9.1 — UI screenshots, December 2, 2026. Click an image to view its original resolution.*
+
+| Runtime Launcher | Governance & Authority |
+|---|---|
+| [![Local model and runtime management](assets/graphics/Os_Screenshot_Runtime_Launcher.png)](assets/graphics/Os_Screenshot_Runtime_Launcher.png) | [![Client approval and workspace permissions](assets/graphics/Os_Screenshot_Governance.png)](assets/graphics/Os_Screenshot_Governance.png) |
+
+| Epoptis Observer | Dependency Guard |
+|---|---|
+| [![Overview of observer guards](assets/graphics/Os_Screenshot_Observer.png)](assets/graphics/Os_Screenshot_Observer.png) | [![Dependency observations and available updates](assets/graphics/Os_Screenshot_Observer_Dependency_Guard.png)](assets/graphics/Os_Screenshot_Observer_Dependency_Guard.png) |
+
+### Database Guard
+
+[![Database observations, backup evidence and deviations](assets/graphics/Os_Screenshot_Observer_Database_Guard.png)](assets/graphics/Os_Screenshot_Observer_Database_Guard.png)
+
+### AI interaction — Ergon Cheir
+
+| Worker executing a task | Worker response and tool calls |
+|---|---|
+| [![Worker executing a document-reading task](assets/graphics/Os_Screenshot_Chat1.png)](assets/graphics/Os_Screenshot_Chat1.png) | [![Worker response with tool-call summary](assets/graphics/Os_Screenshot_Chat2.png)](assets/graphics/Os_Screenshot_Chat2.png) |
 
 ## Where Os stands today
 
