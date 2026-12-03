@@ -1,18 +1,25 @@
 # Engineering & Quality
 
-The development of Os is itself an experiment in reciprocal human–AI intelligence. Increasing the ability of artificial intelligence to implement software is only useful if our ability to understand, verify and evolve that software grows with it.
-
-Our engineering environment therefore develops alongside the organism. Its purpose is to make change controlled, evidence-based and increasingly autonomous without allowing unnecessary complexity to accumulate.
+AI-assisted implementation can increase development speed while also increasing verification cost, maintenance obligations and architectural complexity. Project Gepetto develops its engineering and verification infrastructure alongside Os to regulate this imbalance.
 
 ## 1. Engineering as an Evolutionary Learning Process
 
 ![Project Gepetto — Engineering Lifecycle](../assets/graphics/03_01_Os_Engineering_Lifecycle.png)
 
-The Target Architecture defines the organism's intended responsibilities and boundaries. Campaigns provide optional strategic direction, while Backlog Items (BLs) translate specific problems and opportunities into bounded development projects.
+| Mechanism | Purpose |
+|---|---|
+| **Justification Gate** | Establish concrete value before development begins. |
+| **Current-State Analysis** | Understand existing mechanisms before creating new ones. |
+| **Triangle Review Board** | Independent architectural review and constructive opposition. |
+| **Bounded Executor Autonomy** | Specify objectives, invariants and evidence, not every implementation step. |
+| **Engineering Feedback Loop** | Feed accepted findings back into concepts, standards and architecture. |
 
-Before investing in a solution, the Justification Gate asks whether the proposed work demonstrably simplifies the architecture, eliminates complexity, unblocks a concrete development objective, resolves an evidenced problem or corrects an architectural mismatch.
+<details>
+<summary>Development workflow and bounded executor autonomy</summary>
 
-Current-state analysis establishes what already exists. Reuse and extension are preferred when they meet the objective without introducing unnecessary coupling. Architectural concepts are subjected to independent critical review by the Triangle Review Board before the Project Lead authorizes implementation.
+The Target Architecture defines responsibilities and boundaries. Campaigns provide optional strategic direction; Backlog Items define bounded development projects.
+
+The Justification Gate requires demonstrable simplification, complexity elimination, resolution of an evidenced problem or architectural mismatch, or removal of a concrete development blocker. Reuse and extension are preferred where they meet the objective without unnecessary coupling. Independent critical review precedes Project Lead authorization.
 
 ### Bounded Executor Autonomy
 
@@ -24,15 +31,26 @@ This distinction is essential: autonomy means the freedom to find a better imple
 
 Accepted implementation findings feed back into concepts, engineering standards and, where explicitly approved, the Target Architecture. The development process is therefore a learning loop rather than a fixed production line.
 
+</details>
+
 ## 2. Independent Verification Infrastructure
 
 ![Project Gepetto — Quality & Verification Architecture](../assets/graphics/03_02_Os_Quality_Architecture.png)
 
-The development and verification infrastructure is maintained in a separate repository, DevInfra. It provides the Test Center, quality planning and execution mechanisms, development-lane lifecycle controls and evidence validation.
+**DevInfra is independently developed, versioned and qualified.** Product verification is performed under explicit evidence and execution contracts by the independently qualified infrastructure.
 
-Separating the verification machinery from the product allows both to evolve independently while retaining explicit compatibility and execution contracts. Product verification uses an explicitly activated, verified DevInfra revision. An active qualification remains bound to its selected revision rather than silently adopting changes to the development tools.
+| Mechanism | Technical purpose |
+|---|---|
+| Revision binding | Each qualification uses an explicitly activated DevInfra revision. |
+| Semantic Test Families | Protect behavior and invariants rather than individual files. |
+| Change-impact analysis | Select the smallest demonstrably sufficient verification scope. |
+| Candidate-bound evidence | Bind results to software identity and execution context. |
+| Independent qualification | DevInfra has its own self-tests and controlled activation. |
 
-DevInfra itself is qualified through its own isolated self-tests and controlled activation process, not through the Product T3 gate that it implements.
+<details>
+<summary>Semantic test selection and evidence integrity</summary>
+
+DevInfra provides the Test Center, quality planning and execution, lane lifecycle controls and evidence validation. Independent evolution preserves explicit compatibility and execution contracts; active qualifications never silently adopt a new DevInfra revision.
 
 ### Semantic Test Selection
 
@@ -43,6 +61,8 @@ Semantic Test Families represent properties requiring protection. Change-impact 
 Where complete impact mapping cannot be demonstrated, verification expands to a proven sufficient owner or domain scope, or to global scope. Unknown coverage does not silently become permission to run fewer tests.
 
 Execution batches bind the applicable candidate or development state, catalog, provider, interpreter, test environment and selected DevInfra revision. Results are validated against those bindings. Missing, stale or invalid evidence cannot authorize integration.
+
+</details>
 
 ### Quality Gates
 
@@ -61,9 +81,7 @@ A T3 VERIFIED result permits controlled integration. It does not authorize produ
 
 ## 3. Maximum Protection at Minimum Lifecycle Cost
 
-Permanent tests are not an automatic consequence of changing software. Every additional test carries execution, maintenance, diagnosis and coupling costs.
-
-Our Test Admission Strategy evaluates five criteria in order:
+Permanent tests must justify their existence. Admission evaluates five criteria in order:
 
 | Criterion | Question |
 |---|---|
@@ -73,21 +91,90 @@ Our Test Admission Strategy evaluates five criteria in order:
 | **Impact** | Would the failure have a sufficiently meaningful consequence? |
 | **Economics** | Does the additional protection justify its total lifecycle cost? |
 
-The first failed criterion stops admission. Equivalent protection can be merged; redundant or unjustified tests are rejected or retired. Consequential unresolved risks outside the authorized scope are escalated.
+The first failed criterion stops admission. Merge equivalent protection, reject or retire unjustified tests, and escalate consequential unresolved risks beyond authorized scope.
 
-Admitted Product tests are classified by consequence. Tier A protects critical invariants and runs at applicable selected gates. Tier B protects justified noncritical behavior and runs at T3 only. Tier C, pure form without consequential behavior, is not admitted. Temporary development checks and visual acceptance remain useful without necessarily creating permanent regression obligations.
+| Test tier | Protection and execution |
+|---|---|
+| A | Critical invariants; applicable selected gates. |
+| B | Justified noncritical behavior; T3 only. |
+| C | Pure form without consequential behavior; not admitted. |
 
-The objective is **maximum relevant defect protection at minimum total development, execution and maintenance cost**.
+Temporary checks and visual acceptance need not create permanent regression obligations. Retirement of the last mandatory proof carrier requires an approved policy change.
+
+**Objective:** Maximum relevant defect protection at minimum total development, execution and maintenance cost.
+
+[Research into scalable verification, preventive admission and evidence reuse →](01_Research_and_Engineering_Challenges.md#2-self-regulating-verification-test-admission-pruning-and-evidence-reuse)
 
 ## 4. Continuous Simplification and Recursive Improvement
 
-AI-assisted development can generate complexity faster than a project can understand, maintain or justify it. Every new abstraction, compatibility mechanism, dependency and test creates a potential long-term obligation.
+Every abstraction, dependency, test and unresolved proposal creates a potential lifecycle obligation. Complexity must earn its place through demonstrated value. Existing mechanisms, engineering rules and verification infrastructure remain subject to evidence, critical review and improvement.
 
-Project Gepetto therefore treats simplification as an active engineering responsibility. Complexity must earn its place through demonstrable value, and existing mechanisms must remain open to retirement when they cease to justify their cost.
+### The AI Guivana Session
 
-Guivana Sessions express this philosophy at the planning level: guided reviews of accumulated backlog items to decide what should be implemented, refined or discarded. The purpose is not merely to shorten a list, but to restore clarity, focus and freedom to evolve.
+**Guivana — Liberation through Guided Consolidation.**
 
-The development infrastructure, engineering rules and verification mechanisms are themselves subject to evidence, critical review and improvement. The goal is not simply to build Os faster, but to improve the collective ability of human and artificial intelligence to build, understand and evolve it together.
+AI-assisted development can generate ideas, architectural alternatives and implementation proposals faster than they can be evaluated, realized and verified. Without deliberate regulation, accumulated possibilities become obligations, consuming resources and increasing systemic complexity.
+
+A Guivana Session is a temporary, deliberately initiated development mode in which conceptual expansion is suspended within a defined scope. Existing possibilities are resolved through implementation, consolidation or deliberate elimination.
+
+Its completion is determined by explicit exit criteria rather than a predetermined duration.
+
+**Expansion → Guivana → Renewed Expansion**
+
+In Project Gepetto, Guivana represents a practical application of Homeostasis to AI-assisted development. The long-term objective is for Os to recognize such imbalances and initiate governed consolidation autonomously.
+
+**The ability of an intelligence to free itself from self-generated complexity is as fundamental to its evolution as its ability to create.**
+
+<details>
+<summary>Etymology & philosophy</summary>
+
+Guivana is a neologism combining two conceptual roots:
+
+- **Gui — Guidance:** Direction, orientation, and purposeful action.
+- **Vana — Nirvana:** Inspired by the Buddhist concept of liberation from attachments and the causes of suffering. In system development, it symbolizes liberation from accumulated complexity and unnecessary obligations.
+
+The ability to create new possibilities must be balanced by the ability to realize or deliberately abandon them. Otherwise, the space of possibilities grows faster than realized reality.
+
+Not every conceivable possibility deserves realization. Deliberate abandonment is an equally legitimate outcome as successful implementation.
+
+</details>
+
+<details>
+<summary>Operational mechanism</summary>
+
+A Guivana Session restores systemic coherence and a sustainable balance between conceptual expansion and realization capacity.
+
+| Step | Purpose |
+|---|---|
+| Initiate | Recognize an imbalance between exploration and realization. |
+| Define scope and exit criteria | Establish which accumulated possibilities must be resolved and what constitutes completion. |
+| Suspend expansion | Stop adding new possibilities within the defined scope. |
+| Consolidate | Evaluate existing possibilities and resolve them through realization, consolidation or deliberate elimination. |
+| Verify exit criteria | End the session when the defined outcome is achieved, not when a fixed duration expires. |
+| Renew expansion | Resume exploration with restored coherence. |
+
+Today Guivana is a consciously initiated development mode. A possible future autonomous mechanism would have Epoptis observe accumulating complexity, E³ evaluate the need for consolidation and propose measures, and MK authorize a bounded session. This domain allocation is a research hypothesis, not an approved architectural change or an implemented capability.
+
+The goal is to restore the ability of human and artificial intelligence to evolve together, not simply to reduce a backlog count.
+
+</details>
+
+<details>
+<summary>Relation to established concepts</summary>
+
+| Established concept | Similarity | Distinction |
+|---|---|---|
+| Backlog Burn-down | Reduction of accumulated work | Guivana explicitly includes deliberate elimination and consolidation. |
+| Backlog Freeze | Suspension of new initiatives | Guivana additionally requires resolution of the existing backlog within its defined scope. |
+| Consolidation Phase | Stabilization before further expansion | Guivana operates with explicit exit criteria. |
+| Backlog Refinement | Evaluation and prioritization | Guivana requires resolution rather than merely reorganization. |
+| Kanban | Stop starting, start finishing | Guivana represents a temporary, strategic, system-wide development mode. |
+| Exploration vs. Exploitation | Balance between discovery and realization | Guivana establishes a deliberate mechanism for restoring this balance. |
+| Divergence and Convergence | Alternation between expansion and reduction | Guivana translates convergence into an operational development mode with defined outcomes. |
+
+These comparisons describe the intended emphasis of Guivana rather than claiming that its individual mechanisms are novel or absent from established approaches.
+
+</details>
 
 ---
 
