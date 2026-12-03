@@ -8,9 +8,17 @@
 
 Project Gepetto explores this question through Os — the Organism, a local-first AI system combining large language model (LLM) orchestration, governed AI agents and human–AI collaboration. Its architecture is designed to enable increasingly autonomous, self-observing and adaptive intelligence without dependence on a single model or provider.
 
+## Building the Foundations
+
+Project Gepetto is a long-term research experiment, not a conventional product development effort.
+
+We are currently building the workbench upon which the actual experiment can unfold: the architectural foundations, governance mechanisms, cognitive infrastructure, self-observation capabilities and engineering instruments required for human and artificial intelligence to evolve together.
+
+The software presented here represents the current state of these foundations — not the realization of Third Intelligence.
+
 [![Os — The Organism home interface](assets/graphics/Os_Screenshot_HOME.png)](assets/graphics/Os_Screenshot_HOME.png)
 
-*The Organism — Os v1.9.1 user interface.*
+*Os v1.9.1 — The current experimental foundations.*
 
 [Explore the UI](#inside-os) · [Explore the documentation](#explore-project-gepetto)
 
@@ -42,7 +50,7 @@ Os is an ongoing research and engineering project. The software is the experimen
 
 ## Where Os stands today
 
-*Development snapshot: November 30, 2026 · Production release v1.8.0, November 27, 2026.*
+*UI snapshot: December 2, 2026 (Os v1.9.1) · Production release at the time of this snapshot: v1.9.1, released December 1, 2026.*
 
 - **Local LLM orchestration and AI governance:** local inference and external model integration, runtime management, Model Context Protocol (MCP) tool access, policy enforcement and explicit authorization.
 - **Self-observation:** Epoptis Observer provides the foundations of structural awareness through dependency and change observation.
