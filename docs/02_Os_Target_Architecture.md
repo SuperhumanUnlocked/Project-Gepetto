@@ -26,13 +26,13 @@ Six cooperating domains establish what Os knows, observes, values, permits and s
 | **M² — Mesítēs Membrane** | Mediates interactions and enforces operational permissions. | Routing, sessions, permission decisions |
 | **Epoptis** | Observes structure, state, behavior and change. | Dependency Guard and Database Guard |
 | **E³ — Energo Eudaimonia Engine** | Designs experiments, evaluates outcomes and proposes improvements. | Assessment Center for model/runtime qualification |
-| **CORDIS** | Relates claims to evidence and develops justified, revisable knowledge. | Target domain |
-| **Kalliopē** | Interprets evolving relationships, reciprocity and trust. | Target domain |
+| **CORDIS** | Relates claims to evidence and develops justified, revisable knowledge. | Not yet implemented |
+| **Kalliopē** | Interprets evolving relationships, reciprocity and trust. | Not yet implemented |
+
+<a name="mk--melissokómos--governance--immune-system"></a>
 
 <details>
 <summary><strong>MK — Melissokómos | Governance & Immune System</strong></summary>
-
-### MK — Melissokómos | Governance & Immune System
 
 *The Beekeeper.*
 
@@ -44,10 +44,10 @@ Six cooperating domains establish what Os knows, observes, values, permits and s
 
 </details>
 
+<a name="m²--mesítēs-membrane--orchestration--policy-enforcement"></a>
+
 <details>
 <summary><strong>M² — Mesítēs Membrane | Orchestration & Policy Enforcement</strong></summary>
-
-### M² — Mesítēs Membrane | Orchestration & Policy Enforcement
 
 *The Mediator.*
 
@@ -59,10 +59,10 @@ Six cooperating domains establish what Os knows, observes, values, permits and s
 
 </details>
 
+<a name="epoptis--structural--reflective-observation"></a>
+
 <details>
 <summary><strong>Epoptis | Structural & Reflective Observation</strong></summary>
-
-### Epoptis | Structural & Reflective Observation
 
 *The Observer.*
 
@@ -74,10 +74,10 @@ Six cooperating domains establish what Os knows, observes, values, permits and s
 
 </details>
 
+<a name="e³--energo-eudaimonia-engine--operative-improvement"></a>
+
 <details>
 <summary><strong>E³ — Energo Eudaimonia Engine | Operative Improvement</strong></summary>
-
-### E³ — Energo Eudaimonia Engine | Operative Improvement
 
 *Purposeful action and development toward flourishing.*
 
@@ -89,10 +89,10 @@ Six cooperating domains establish what Os knows, observes, values, permits and s
 
 </details>
 
+<a name="cordis--coherent-relational-dialectical-integrated-system--epistemics"></a>
+
 <details>
 <summary><strong>CORDIS — COherent Relational Dialectical Integrated System | Epistemics</strong></summary>
-
-### CORDIS — COherent Relational Dialectical Integrated System | Epistemics
 
 *Of the heart — the epistemic heart of Os.*
 
@@ -104,10 +104,10 @@ Six cooperating domains establish what Os knows, observes, values, permits and s
 
 </details>
 
+<a name="kalliopē--relational-intelligence"></a>
+
 <details>
 <summary><strong>Kalliopē | Relational Intelligence</strong></summary>
-
-### Kalliopē | Relational Intelligence
 
 *Wisdom Given Voice.*
 
@@ -129,10 +129,10 @@ Kalliopē, the eldest and foremost of the nine Muses, is a daughter of Zeus and 
 |---|---|---|
 | **EC — Ergon Cheir** | Executes authorized actions and provides operative capabilities. | Local and external model integration, runtime lifecycle, tool calls, file access and worker execution |
 
+<a name="ec--ergon-cheir--execution--system-capabilities"></a>
+
 <details>
 <summary><strong>EC — Ergon Cheir | Execution & System Capabilities</strong></summary>
-
-### EC — Ergon Cheir | Execution & System Capabilities
 
 *The Executive Hand.*
 
@@ -147,16 +147,6 @@ Kalliopē, the eldest and foremost of the nine Muses, is a daughter of Zeus and 
 <a name="5-the-organism-as-a-cooperative-system"></a>
 
 ## The Organism as a Cooperative System
-
-| Domain | Central question |
-|---|---|
-| MK | What should we do, and who may authorize it? |
-| M² | What is permitted under the current conditions? |
-| EC | How do we perform the permitted action? |
-| Epoptis | What is happening? |
-| CORDIS | What do we have reason to believe? |
-| E³ | What could we do better? |
-| Kalliopē | How are our relationships evolving? |
 
 The architecture becomes meaningful through the relationships between its domains.
 
@@ -204,10 +194,10 @@ The fourteen fundamental principles define the conditions under which Os is inte
 
 Two complementary architectural rules govern technology selection and the integration of external systems.
 
+<a name="technology-fitness"></a>
+
 <details>
 <summary><strong>Technology Fitness — earned complexity, plane fitness and AI operability</strong></summary>
-
-### Technology Fitness
 
 - **Earned complexity.** Languages, frameworks, runtimes and infrastructure are selected per concrete architectural boundary; additional technology and polyglot complexity must demonstrate material benefit over the existing solution before adoption.
 - **Plane fitness.** Control-plane and compute-plane concerns are evaluated independently; a technology earns use only within the plane and boundary where its runtime, safety, lifecycle and integration properties provide evidence-backed advantage.
@@ -215,10 +205,10 @@ Two complementary architectural rules govern technology selection and the integr
 
 </details>
 
+<a name="external-integration-failure-isolation"></a>
+
 <details>
 <summary><strong>External Integration Failure Isolation — functional reuse and fail-closed locality</strong></summary>
-
-### External Integration Failure Isolation
 
 External integrations — any provider, any transport — connect to Os without becoming an availability dependency of it.
 
@@ -232,4 +222,4 @@ Shared core authorities such as MK remain genuine shared dependencies; the invar
 
 ---
 
-*Architectural basis: Target Architecture v2.7 (November 2026). Implemented foundations reflect the December 2026 capability snapshot, not full realization of every domain. The Organism Map depicts the BL-202 development implementation, not a screenshot of the currently released production UI.*
+*Architectural basis: Target Architecture v2.7 (November 2026). Implemented foundations reflect the December 2026 capability snapshot, not full realization of every domain. The Organism Map is an earlier development snapshot, not a screenshot of the December 2026 production UI.*

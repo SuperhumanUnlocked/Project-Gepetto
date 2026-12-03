@@ -6,7 +6,7 @@
 
 **Can human and artificial intelligences evolve together, creating insights and capabilities that none of them could achieve alone?**
 
-Project Gepetto is a long-term research experiment into **Third Intelligence**: intelligence emerging temporarily through reciprocal human–AI interaction.
+Project Gepetto is a long-term research experiment into **Third Intelligence**: a volatile, emergent state of collective intelligence arising through productive friction between distinct intelligences.
 
 We are building **Os — the Organism**, a local-first AI system designed to work with different models and providers. It provides a foundation for controlled tool use, self-observation and future human–AI experiments.
 
@@ -74,7 +74,7 @@ Our codebase is protected by approximately **11,000 tests** (December 2026). AI-
 ## Inside Os
 
 <details>
-<summary>Explore all seven additional UI screenshots</summary>
+<summary><strong>Explore all seven additional UI screenshots</strong></summary>
 
 *Os v1.9.1 — UI screenshots, December 2, 2026. Click an image to view its original resolution.*
 
@@ -99,7 +99,7 @@ Our codebase is protected by approximately **11,000 tests** (December 2026). AI-
 </details>
 
 <details>
-<summary>Seven strategic development campaigns</summary>
+<summary><strong>Seven strategic development campaigns</strong></summary>
 
 The project organizes related development objectives into seven strategic campaigns:
 
@@ -122,7 +122,7 @@ The product and DevInfra source repositories remain private pending technical, c
 We welcome constructive criticism, counterexamples and relevant research.
 
 <details>
-<summary>Publication and intended licensing model</summary>
+<summary><strong>Publication and intended licensing model</strong></summary>
 
 This repository is the public entry point for Project Gepetto. Internal project management remains separate.
 

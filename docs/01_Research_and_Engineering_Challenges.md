@@ -24,7 +24,7 @@ Os provides an experimental environment for four investigations. We distinguish 
 **Validation.** Compare workload quality, tool reliability, policy compliance, peak memory, transition time and recovery against the existing lifecycle. Preserve the organism's identity and state; interruption-free inference is not a requirement.
 
 <details>
-<summary>Existing research and technology</summary>
+<summary><strong>Existing research and technology</strong></summary>
 
 | Reference | Relevant mechanism |
 |---|---|
@@ -36,7 +36,7 @@ Os provides an experimental environment for four investigations. We distinguish 
 </details>
 
 <details>
-<summary>Experimental design and unresolved questions</summary>
+<summary><strong>Experimental design and unresolved questions</strong></summary>
 
 Compare existing techniques rather than assuming a new serving architecture is required. Sleep modes, engine recovery, live engine editing and replacement solve different layers of the problem. Retaining weights does not prove behavioral equivalence; keeping two engines resident may exceed local memory.
 
@@ -64,7 +64,7 @@ The intended result is a governed renewal mechanism. Autonomous adoption is not 
 **Validation.** Measure total development, execution and maintenance cost, admission errors, relevant failures detected or missed, dependency coverage and evidence-invalidation overhead. Compare against existing verification, preserving mandatory proof obligations. A smaller test suite or faster execution is not sufficient evidence of improvement.
 
 <details>
-<summary>Observed findings and limitations</summary>
+<summary><strong>Observed findings and limitations</strong></summary>
 
 | Observation | Consequence |
 |---|---|
@@ -76,7 +76,7 @@ These observations motivate earlier refusal of invalid execution contexts, remov
 </details>
 
 <details>
-<summary>Test quality, preventive admission and continuous pruning</summary>
+<summary><strong>Test quality, preventive admission and continuous pruning</strong></summary>
 
 Our Test Strategy defines the objective: **maximum relevant defect protection at minimum total development, execution and maintenance cost.**
 
@@ -109,7 +109,7 @@ See [Engineering & Quality](03_Engineering_and_Quality.md) for the established e
 </details>
 
 <details>
-<summary>Selective execution and incremental evidence reuse</summary>
+<summary><strong>Selective execution and incremental evidence reuse</strong></summary>
 
 A new candidate requires complete valid evidence. It does not necessarily require every piece of evidence to be generated again.
 
@@ -136,7 +136,7 @@ The unresolved question is whether establishing continuing evidence validity cos
 </details>
 
 <details>
-<summary>Existing research and technology</summary>
+<summary><strong>Existing research and technology</strong></summary>
 
 | Reference | Relevant mechanism |
 |---|---|
@@ -166,7 +166,7 @@ Capability discovery → Semantic selection → Schema on demand → Governed ex
 **Validation.** Compare total tokens, inference calls, peak memory, latency, selection and invocation accuracy, and authorization/refusal behavior against direct tool calls. Discovery overhead and additional calls must not erase the benefit.
 
 <details>
-<summary>Existing research and technology</summary>
+<summary><strong>Existing research and technology</strong></summary>
 
 | Reference | Relevant mechanism |
 |---|---|
@@ -178,7 +178,7 @@ Capability discovery → Semantic selection → Schema on demand → Governed ex
 </details>
 
 <details>
-<summary>Experimental design and unresolved questions</summary>
+<summary><strong>Experimental design and unresolved questions</strong></summary>
 
 Compare deterministic and retrieval-based discovery, specialized small-model selection, native provider support and bounded program execution on real local workloads. Provider-managed mechanisms do not establish compatibility with local quantized models or existing MCP hosts.
 
@@ -200,7 +200,7 @@ Neither progressive disclosure nor general-purpose programmatic orchestration is
 **Validation.** Compare original and reconstructed inputs on task success, preservation of intent, negation, constraints, ambiguity and provenance; measure actual model tokenization, preprocessing and inference latency, memory and usefulness across subsequent turns.
 
 <details>
-<summary>Existing research and technology</summary>
+<summary><strong>Existing research and technology</strong></summary>
 
 | Reference | Relevant mechanism |
 |---|---|
@@ -212,7 +212,7 @@ Neither progressive disclosure nor general-purpose programmatic orchestration is
 </details>
 
 <details>
-<summary>Experimental design and unresolved questions</summary>
+<summary><strong>Experimental design and unresolved questions</strong></summary>
 
 Compare existing prompt compressors, structured representations, deterministic parsing, retrieval and smaller specialized models.
 

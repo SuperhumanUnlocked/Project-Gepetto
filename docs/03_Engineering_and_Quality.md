@@ -14,14 +14,14 @@ AI-assisted implementation can increase development speed while also increasing 
 | **Bounded Executor Autonomy** | Specify objectives, invariants and evidence, not every implementation step. |
 | **Engineering Feedback Loop** | Feed accepted findings back into concepts, standards and architecture. |
 
+<a name="bounded-executor-autonomy"></a>
+
 <details>
-<summary>Development workflow and bounded executor autonomy</summary>
+<summary><strong>Development workflow and bounded executor autonomy</strong></summary>
 
 The Target Architecture defines responsibilities and boundaries. Campaigns provide optional strategic direction; Backlog Items define bounded development projects.
 
 The Justification Gate requires demonstrable simplification, complexity elimination, resolution of an evidenced problem or architectural mismatch, or removal of a concrete development blocker. Reuse and extension are preferred where they meet the objective without unnecessary coupling. Independent critical review precedes Project Lead authorization.
-
-### Bounded Executor Autonomy
 
 A development project is divided into atomic work packages (APs), each establishing a stable, verifiable checkpoint. Work Orders (WOs) define bounded executor assignments within those packages.
 
@@ -47,12 +47,12 @@ Accepted implementation findings feed back into concepts, engineering standards 
 | Candidate-bound evidence | Bind results to software identity and execution context. |
 | Independent qualification | DevInfra has its own self-tests and controlled activation. |
 
+<a name="semantic-test-selection"></a>
+
 <details>
-<summary>Semantic test selection and evidence integrity</summary>
+<summary><strong>Semantic test selection and evidence integrity</strong></summary>
 
 DevInfra provides the Test Center, quality planning and execution, lane lifecycle controls and evidence validation. Independent evolution preserves explicit compatibility and execution contracts; active qualifications never silently adopt a new DevInfra revision.
-
-### Semantic Test Selection
 
 The Test Center selects evidence according to the behavior and invariants that a change can affect, rather than treating every changed file as an independent testing obligation.
 
@@ -126,7 +126,7 @@ In Project Gepetto, Guivana represents a practical application of Homeostasis to
 **The ability of an intelligence to free itself from self-generated complexity is as fundamental to its evolution as its ability to create.**
 
 <details>
-<summary>Etymology & philosophy</summary>
+<summary><strong>Etymology & philosophy</strong></summary>
 
 Guivana is a neologism combining two conceptual roots:
 
@@ -140,7 +140,7 @@ Not every conceivable possibility deserves realization. Deliberate abandonment i
 </details>
 
 <details>
-<summary>Operational mechanism</summary>
+<summary><strong>Operational mechanism</strong></summary>
 
 A Guivana Session restores systemic coherence and a sustainable balance between conceptual expansion and realization capacity.
 
@@ -160,7 +160,7 @@ The goal is to restore the ability of human and artificial intelligence to evolv
 </details>
 
 <details>
-<summary>Relation to established concepts</summary>
+<summary><strong>Relation to established concepts</strong></summary>
 
 | Established concept | Similarity | Distinction |
 |---|---|---|
