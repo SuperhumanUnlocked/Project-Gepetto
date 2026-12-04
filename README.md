@@ -121,14 +121,13 @@ The product and DevInfra source repositories remain private pending technical, c
 
 We welcome constructive criticism, counterexamples and relevant research.
 
-<details>
-<summary><strong>Publication and intended licensing model</strong></summary>
+## Licensing & support
 
-This repository is the public entry point for Project Gepetto. Internal project management remains separate.
+Original project documentation and explanatory graphics are available under [CC BY-NC-SA 4.0](LICENSE), within the scope and exceptions defined in [Licensing & Project Identity](LICENSING.md). Brand assets, screenshots and separately licensed material are excluded from this grant. Os and DevInfra will carry their own software licenses.
 
-The intended licensing model allows free non-commercial use, with commercial use subject to a separate agreement. Exact licensing terms are to be finalized; this README does not grant a license.
+Project Gepetto is independently developed. Sponsorship, hardware support, research cooperation and commercial licensing inquiries are welcome: [contact@superhumanunlocked.com](mailto:contact@superhumanunlocked.com).
 
-</details>
+Copyright © 2025–2026 Mirko Kubin — SuperhumanUnlocked / Project Gepetto.
 
 ---
 
