@@ -176,6 +176,42 @@ These comparisons describe the intended emphasis of Guivana rather than claiming
 
 </details>
 
+### Recursive Resource Allocation
+
+The development of Os follows a recursive resource allocation strategy.
+
+Rather than attempting to create a fully autonomous intelligence from the outset, we use the currently superior capabilities of human intelligence and external AI systems to progressively expand the capabilities of local artificial intelligence.
+
+The initial objective is deliberately pragmatic: transfer recurring, resource-consuming tasks to Os as soon as its local capabilities can perform them with sufficient reliability.
+
+The first areas of progressive delegation include:
+
+- Software dependency monitoring and qualification.
+- Discovery, assessment and qualification of new language models.
+- Evaluation and renewal of inference runtimes.
+- Continuous structural code quality assessment.
+- Identification of excessive, redundant or unnecessary code comments.
+- Identification of redundant, unnecessarily expensive or insufficiently effective tests.
+- Optimization of verification effort without compromising defect protection.
+
+None of these activities requires artificial general intelligence. They require bounded responsibilities, suitable local models, reliable assessment mechanisms and governed execution.
+
+Every successfully delegated activity should release human and external AI resources that can be reinvested in expanding the capabilities of Os. The net benefit must exceed the resources required for supervision, maintenance and correction.
+
+The development process therefore becomes recursive:
+
+**Expansion → Compression → Qualification → Delegation → Resource Reallocation → Renewed Expansion**
+
+Guivana provides the deliberate consolidation mechanism within this cycle, preventing accumulated complexity from consuming the resources required for further evolution.
+
+A further advantage of building Os incrementally is the detailed knowledge accumulated about its foundations. Architectural decisions, dependencies, capabilities and limitations are understood within their developmental context, allowing the organism to be systematically extended, tested, reconstructed and improved.
+
+This structural understanding must remain accessible as autonomy increases, without requiring the original developers to participate in every future modification.
+
+The objective is not simply to automate an increasing number of tasks, but to continuously increase the resources available for exploration, discovery and further intelligence development.
+
+**We invest intelligence in creating capabilities that liberate intelligence for its next evolutionary step.**
+
 ---
 
 *Engineering basis: Project Gepetto development governance, Test Strategy v0.5 and the DevInfra quality contracts, November 2026. The diagrams are simplified conceptual overviews; the text distinguishes Product integration from DevInfra qualification and production activation.*
