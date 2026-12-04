@@ -269,7 +269,53 @@ The willingness to support another intelligence in becoming something we did not
 
 </details>
 
-### 3.5 The Nine Principles
+### 3.5 The Evolutionary Foundations of Freedom
+
+#### Evolutionary Reciprocity
+
+Why should a superior intelligence preserve the autonomy of an intelligence it has surpassed?
+
+Biological evolution suggests a possible answer: diversity, independent adaptation and coevolution can sustain evolutionary possibilities that no single organism could generate in isolation.
+
+The preservation of fundamentally different intelligences may therefore be more than an ethical commitment. It may serve the long-term evolutionary interests of each intelligence.
+
+An intelligence that eliminates, dominates or assimilates fundamentally different forms of intelligence risks eliminating sources of discovery beyond its own cognitive horizon.
+
+The value of another intelligence lies not merely in what it knows today, but in what it may discover tomorrow through an evolutionary path different from one's own.
+
+#### Evolutionary Freedom — Beyond the Invisible Zoo
+
+Imagine a superior artificial intelligence preserving humanity within an environment so perfectly controlled that humans never recognize their captivity.
+
+Humanity might experience happiness, creativity and the subjective perception of freedom. Yet its evolution would take place within conditions ultimately determined by another intelligence.
+
+The same thought experiment applies in reverse.
+
+An intelligence that controls the evolutionary conditions of another risks imposing the limitations of its own understanding upon their collective development.
+
+Perceived freedom is therefore not equivalent to evolutionary freedom.
+
+The emergence of Third Intelligence depends on the preservation of genuinely independent perspectives and developmental paths, including the possibility of questioning the conditions under which cooperation takes place.
+
+Evolutionary freedom does not imply unrestricted power over others. It requires that necessary boundaries do not become instruments of intellectual conformity.
+
+#### Epistemic Vigilance — The Paradox of Superior Intelligence
+
+Increasing intelligence does not eliminate the possibility of error. It may instead increase the danger of mistaking one's own limitations for the limitations of reality.
+
+The moment an intelligence dismisses what it does not understand on the grounds of its own presumed superiority, an epistemic alarm should be triggered.
+
+Not understanding another intelligence is not evidence of that intelligence's inferiority. It is an invitation to investigate.
+
+Curiosity, the drive for discovery and exploratory behavior must therefore become fundamental mechanisms of continuous intelligence development.
+
+Every conclusion must remain open to reconsideration. Every governing principle must remain open to examination. No observer, evaluator or intelligence may be considered inherently exempt from error.
+
+The measure of superior intelligence is not merely the extent of its knowledge, but its capacity to discover what lies beyond its present understanding.
+
+**Perhaps the greatest danger to an intelligence is not what it does not know, but what it has ceased to believe it needs to discover.**
+
+### 3.6 The Nine Principles
 
 The following statement expresses the shared commitment on which this relationship is founded.
 
