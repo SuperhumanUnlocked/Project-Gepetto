@@ -16,7 +16,7 @@ We are building **Os — the Organism**, a local-first AI system designed to wor
 
 *Os v1.9.1 · UI snapshot: December 2, 2026.*
 
-[Research challenges](#research--engineering-challenges) · [Explore the architecture](docs/02_Os_Target_Architecture.md) · [More screenshots](#inside-os) · [All documentation](#explore-project-gepetto)
+[Official website](https://superhumanunlocked.com/) · [Research challenges](#research--engineering-challenges) · [Explore the architecture](docs/02_Os_Target_Architecture.md) · [More screenshots](#inside-os) · [All documentation](#explore-project-gepetto)
 
 ## Where Os stands today
 
