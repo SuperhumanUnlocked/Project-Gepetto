@@ -127,6 +127,8 @@ Original project documentation and explanatory graphics are available under [CC 
 
 Project Gepetto is independently developed. Sponsorship, hardware support, research cooperation and commercial licensing inquiries are welcome: [contact@superhumanunlocked.com](mailto:contact@superhumanunlocked.com).
 
+Mirko Kubin · Independent AI Researcher · [ORCID: 0009-0006-8772-933X](https://orcid.org/0009-0006-8772-933X)
+
 Copyright © 2025–2026 Mirko Kubin — SuperhumanUnlocked / Project Gepetto.
 
 ---
