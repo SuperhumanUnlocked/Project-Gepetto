@@ -12,6 +12,8 @@ We are building **Os — the Organism**, a local-first AI system designed to wor
 
 **Current phase: Building the experimental workbench, not claiming the realization of Third Intelligence.**
 
+Our development strategy distinguishes the quality of the current system from its capacity to observe, evaluate and improve itself. We prioritize the foundations for that capacity, deliberately deferring selected known limitations until we can investigate them empirically through real workloads and automated observation. This is a controlled research environment, not a claim of general production readiness. See [Engineering & Quality](docs/03_Engineering_and_Quality.md).
+
 [![Os — The Organism home interface](assets/graphics/Os_Screenshot_HOME.png)](assets/graphics/Os_Screenshot_HOME.png)
 
 *Os v1.9.1 · UI snapshot: December 2, 2026.*
@@ -20,7 +22,7 @@ We are building **Os — the Organism**, a local-first AI system designed to wor
 
 ## Where Os stands today
 
-*Capability snapshot: December 2, 2026 · Production v1.9.1, released December 1, 2026.*
+*Capability snapshot: December 15, 2026 · Project's operational release v1.12.3.*
 
 The experimental workbench already provides the following operational capabilities:
 
@@ -28,7 +30,7 @@ The experimental workbench already provides the following operational capabiliti
 |---|---|
 | **Independent development lifecycles** | Two parallel product development lanes with separate code, dependency environments and application state; independently versioned DevInfra; production operates from a sealed release, not a development checkout. |
 | **Production release lifecycle** | Blue/Green-inspired release switching between current and previous sealed releases, with separate database generations, validated migrations and controlled rollback. |
-| **Granular verification** | Change-impact analysis, semantic Test Families, four verification gates (T0–T3) and candidate-bound evidence. Already selective, but test-suite growth and repeated execution increasingly constrain development speed. |
+| **Granular verification** | Change-impact analysis, semantic Test Families, local T0 checks and three planned verification gates (T1–T3) and candidate-bound evidence. Already selective, but test-suite growth and repeated execution increasingly constrain development speed. |
 | **External AI integration** | MCP connections from the subscription-based ChatGPT, Claude and Grok applications rather than separate metered model API integrations. |
 | **Local inference & execution** | Flexible start and stop of different LLM and inference runtime configurations; operational chat with local models, including governed tool calls and HTTP-based file access. E³ Assessment Center evaluates model/runtime configurations against workloads. |
 | **Client-specific governance** | Individual permissions, workspace boundaries and approval policies for ChatGPT, Claude, Grok and local LLM clients. Tool access is governed independently of the intelligence requesting it. |
@@ -40,7 +42,7 @@ Blue/Green-inspired switching provides controlled recovery, not zero-downtime de
 
 ### Scalable Verification in AI-Assisted Development
 
-Our codebase is protected by approximately **11,000 tests** (December 2026). AI-assisted implementation rapidly expands the test suite with each new development, while repeated test execution increasingly slows development.
+Our latest integrated release was verified by a candidate-bound test run with **11,856 passed and 7 skipped** (December 15, 2026). AI-assisted implementation rapidly expands the test suite with each new development, while repeated test execution increasingly slows development.
 
 **Research questions:**
 
@@ -117,13 +119,13 @@ The project organizes related development objectives into seven strategic campai
 
 ## Publication & participation
 
-The product and DevInfra source repositories remain private pending technical, confidentiality and licensing review.
+The source repositories are available for research and independent development: [Os](https://github.com/SuperhumanUnlocked/Os) — the organism; [Os-DevInfra](https://github.com/SuperhumanUnlocked/Os-DevInfra) — its development and verification infrastructure. Fresh-machine installation is not yet supported. See the repository documentation for current capabilities and limitations.
 
 We welcome constructive criticism, counterexamples and relevant research.
 
 ## Licensing & support
 
-Original project documentation and explanatory graphics are available under [CC BY-NC-SA 4.0](LICENSE), within the scope and exceptions defined in [Licensing & Project Identity](LICENSING.md). Brand assets, screenshots and separately licensed material are excluded from this grant. Os and DevInfra will carry their own software licenses.
+Original project documentation and explanatory graphics are available under [CC BY-NC-SA 4.0](LICENSE), within the scope and exceptions defined in [Licensing & Project Identity](LICENSING.md). Brand assets, screenshots and separately licensed material are excluded from this grant. Os and Os-DevInfra are licensed under PolyForm Noncommercial 1.0.0 for first-party software, subject to their respective LICENSE and NOTICE files. See also [Third-party notices for Os](THIRD_PARTY_NOTICES.md), including historical Git materials.
 
 Project Gepetto is independently developed. Sponsorship, hardware support, research cooperation and commercial licensing inquiries are welcome: [contact@superhumanunlocked.com](mailto:contact@superhumanunlocked.com).
 
