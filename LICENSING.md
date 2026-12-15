@@ -22,7 +22,7 @@ Truthful references to the project, attribution, independent research, criticism
 
 ## Software and commercial use
 
-Os and DevInfra are separate repositories. Their applicable software licenses govern their code and distributed artifacts. The planned first-party software model is PolyForm Noncommercial 1.0.0 with separately negotiated commercial licenses; this document does not grant a software license.
+[Os](https://github.com/SuperhumanUnlocked/Os) and [Os-DevInfra](https://github.com/SuperhumanUnlocked/Os-DevInfra) are separate repositories. Their respective LICENSE and NOTICE files govern their first-party software under PolyForm Noncommercial 1.0.0, with separately negotiated commercial licenses. Third-party components retain their applicable terms. See [Third-party notices for Os](THIRD_PARTY_NOTICES.md) for historical Git materials, component licenses and source-availability information. This document does not grant a software license.
 
 Commercial licensing, sponsorship, hardware support and independent research cooperation are welcome by individual arrangement. Financial sustainability supports the continued independent evolution of the project.
 
